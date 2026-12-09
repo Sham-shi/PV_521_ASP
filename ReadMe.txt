@@ -4,6 +4,14 @@ https://www.youtube.com/playlist?list=PLMSRbmYwA6y8
 Hosting:
 0. https://www.monsterasp.net/
 
+Evgeniy:
+https://github.com/Evgeniy-commits/Snake3D
+
+TODO:
+1. Залить репу на GitHub и GitHub-pages;
+2. Установить VMware Workstation: https://drive.google.com/file/d/1zya3C1I7ZmesmYntinjULGMxMxFo0p6T/view?usp=sharing;
+3. Загрузить образ: https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso;
+
 //////////////////////////////////////////////////////////////////////
 ///////////////					React					//////////////
 //////////////////////////////////////////////////////////////////////
@@ -13,6 +21,10 @@ Deployment:
 https://create-react-app.dev/docs/deployment/#:~:text=For%20more%20information%20see%20Firebase%20Hosting.
 
 TODO:
+1. Переход на следующую страницу должен останавливаться на последней странице;
+2. Если количество страниц превышает 10, то должен отображаться определенный диапазон страниц;
+
+DONE:
 1. Залить ReactMovies на GitHub;
 2. Залить ReactMovies на GitHub-pages;
 
